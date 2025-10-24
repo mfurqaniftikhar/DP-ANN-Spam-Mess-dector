@@ -1,6 +1,6 @@
 # Spam SMS Detector App
 
-A simple Streamlit app by **Aurang Zaib** that predicts whether an SMS message is **Spam** or **Not Spam (Ham)** using a pre-trained CNN model built with TensorFlow.
+A simple Streamlit app by **Muhammad Furqan** that predicts whether an SMS message is **Spam** or **Not Spam (Ham)** using a pre-trained CNN model built with TensorFlow.
 
 ## Run the App Locally
 
